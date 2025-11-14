@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Top Dogs Diner | Gourmet Burgers, Hot Dogs & Fries in Moonee Ponds</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        /* Custom font import for a retro/diner feel (Optional, but adds character) */
+        @import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Roboto:wght@400;700&display=swap');
+        
+        /* Define custom Tailwind colors and font family */
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'diner-red': '#B91C1C', /* Deep Red */
+                        'diner-cream': '#F3F4F6', /* Light Gray/Cream */
+                        'diner-black': '#1F2937', /* Dark Gray/Black */
+                        'diner-yellow': '#FBBF24', /* Amber/Mustard */
+                    },
+                    fontFamily: {
+                        'heading': ['"Bebas Neue"', 'sans-serif'],
+                        'body': ['Roboto', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </style>
+</head>
+<body class="font-body bg-diner-cream text-diner-black">
+
+    <header class="bg-diner-black shadow-lg sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-4 flex justify-between items-center">
+            <h1 class="text-3xl font-heading tracking-wider text-diner-cream">
+                TOP DOGS DINER
+            </h1>
+            <nav class="hidden md:flex space-x-8 text-lg font-heading">
+                <a href="#menu" class="text-diner-cream hover:text-diner-yellow transition duration-300">Menu</a>
+                <a href="#about" class="text-diner-cream hover:text-diner-yellow transition duration-300">Our Story</a>
+                <a href="#contact" class="text-diner-cream hover:text-diner-yellow transition duration-300">Location</a>
+            </nav>
+            <a href="https://www.mryum.com/topdogs/pickup" target="_blank" class="bg-diner-red text-diner-cream px-6 py-2 rounded-full text-lg font-heading tracking-wider hover:bg-red-700 transition duration-300">
+                ORDER ONLINE
+            </a>
+        </div>
+    </header>
+
+    <section class="bg-diner-red text-diner-cream py-20 md:py-32 relative overflow-hidden">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <span class="text-xl md:text-2xl font-body mb-2 block">Moonee Ponds' Best</span>
+            <h2 class="text-7xl sm:text-9xl font-heading tracking-widest leading-none mb-6">
+                TOP DOGS
+            </h2>
+            <h3 class="text-3xl sm:text-5xl font-heading tracking-wide mb-10">
+                Gourmet Burgers, Hot Dogs & Loaded Fries
+            </h3>
+            <a href="https://www.mryum.com/topdogs/pickup" target="_blank" class="bg-diner-yellow text-diner-black px-10 py-4 rounded-full text-2xl font-heading tracking-wider shadow-xl hover:bg-amber-400 transform hover:scale-105 transition duration-300 inline-block">
+                ORDER FOR PICKUP & DELIVERY
+            </a>
+        </div>
+        <div class="absolute inset-0 bg-cover opacity-10" style="background-image: url('placeholder-burger-pattern.svg');"></div>
+    </section>
+
+    <section id="menu" class="py-16 md:py-24 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 class="text-5xl font-heading text-center mb-12 text-diner-black">MUST-TRY HIGHLIGHTS</h2>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                
+                <div class="bg-diner-cream p-6 rounded-lg shadow-xl border-t-4 border-diner-red transform hover:shadow-2xl transition duration-300">
+                    <h3 class="text-3xl font-heading mb-2 text-diner-red">THE OG CHEESY</h3>
+                    <p class="text-lg text-gray-700 font-body mb-4">
+                        Grass-fed patty, American cheese, onion, pickle, ketchup and mustard. A timeless classic, done right.
+                    </p>
+                    <div class="text-2xl font-heading text-diner-black">A$16.00</div>
+                    <a href="https://www.mryum.com/topdogs/pickup" target="_blank" class="mt-4 block text-center text-diner-red hover:text-diner-black font-bold">View More Burgers &raquo;</a>
+                </div>
+
+                <div class="bg-diner-cream p-6 rounded-lg shadow-xl border-t-4 border-diner-yellow transform hover:shadow-2xl transition duration-300">
+                    <h3 class="text-3xl font-heading mb-2 text-diner-black">TOP DOG CLASSIC</h3>
+                    <p class="text-lg text-gray-700 font-body mb-4">
+                        Our signature hot dog range featuring premium sausage and a mix of gourmet toppings. Perfect crunch.
+                    </p>
+                    <div class="text-2xl font-heading text-diner-black">From A$12.50</div>
+                    <a href="https://www.mryum.com/topdogs/pickup" target="_blank" class="mt-4 block text-center text-diner-red hover:text-diner-black font-bold">View All Hot Dogs &raquo;</a>
+                </div>
+
+                <div class="bg-diner-cream p-6 rounded-lg shadow-xl border-t-4 border-diner-red transform hover:shadow-2xl transition duration-300">
+                    <h3 class="text-3xl font-heading mb-2 text-diner-red">LOADED FRIES</h3>
+                    <p class="text-lg text-gray-700 font-body mb-4">
+                        Don't forget the sides! Our loaded fries are legendary and the perfect accompaniment to any dog or burger.
+                    </p>
+                    <div class="text-2xl font-heading text-diner-black">See Menu for Pricing</div>
+                    <a href="https://www.mryum.com/topdogs/pickup" target="_blank" class="mt-4 block text-center text-diner-red hover:text-diner-black font-bold">See Full Menu &raquo;</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="py-16 md:py-24 bg-diner-black text-diner-cream">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <h2 class="text-5xl font-heading mb-6 text-diner-yellow">OUR STORY</h2>
+            <p class="text-xl md:text-2xl font-body max-w-4xl mx-auto leading-relaxed">
+                Top Dogs Diner is Moonee Ponds' favorite spot for American-style comfort food, served with a modern gourmet twist. We're passionate about **high-quality, grass-fed patties**, premium hot dogs, and making sure every meal is an experience. Come on down to Margaret Street for a fun, relaxed atmosphere and the best smash burgers and loaded fries in Melbourne!
+            </p>
+        </div>
+    </section>
+
+    <section id="contact" class="py-16 md:py-24 bg-diner-cream">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 class="text-5xl font-heading text-center mb-12 text-diner-black">FIND US & GET IN TOUCH</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-12">
+                
+                <div class="bg-white p-8 rounded-lg shadow-xl border-l-4 border-diner-red">
+                    <h3 class="text-3xl font-heading mb-4 text-diner-red">LOCATION & HOURS</h3>
+                    <p class="text-xl font-body mb-4">
+                        <strong class="font-bold">Address:</strong><br>
+                        4 Margaret Street<br>
+                        Moonee Ponds, VIC 3039, Australia
+                    </p>
+                    <p class="text-xl font-body mb-4">
+                        <strong class="font-bold">Phone:</strong><br>
+                        (03) 9077 3035 <br>
+                        Mobile: 0404 625 333
+                    </p>
+                    <p class="text-xl font-body">
+                        <strong class="font-bold">Estimated Hours:</strong><br>
+                        12:00 PM – 11:00 PM Daily (Check Uber Eats/Mr Yum for exact times)
+                    </p>
+                </div>
+
+                <div class="bg-gray-200 p-8 rounded-lg shadow-xl flex flex-col justify-center items-center">
+                    <div class="text-diner-black text-center">
+                        <svg class="w-16 h-16 mx-auto mb-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.828 0l-4.243-4.243a8 8 0 1111.314 0z"></path><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"></path></svg>
+                        <p class="text-2xl font-heading mb-2">VISIT US</p>
+                        <p class="text-lg font-body">Click below for Google Maps directions to 4 Margaret St.</p>
+                        <a href="https://maps.app.goo.gl/YourGoogleMapsLinkHere" target="_blank" class="mt-4 inline-block bg-diner-black text-diner-cream px-6 py-2 rounded-full font-heading hover:bg-diner-red transition duration-300">
+                            GET DIRECTIONS
+                        </a>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-diner-black text-diner-cream py-8">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <p class="text-sm mb-4">&copy; 2025 Top Dogs Diner. All Rights Reserved. | Designed by [Your AI Web Design Company]</p>
+            
+            <div class="flex justify-center space-x-6">
+                <a href="#" class="text-diner-cream hover:text-diner-yellow transition duration-300" aria-label="Facebook">
+                    <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2C6.477 2 2 6.477 2 12c0 4.991 3.656 9.124 8.438 9.878v-6.987h-2.25v-2.891h2.25V9.457c0-2.243 1.34-3.488 3.447-3.488 1.037 0 2.135.185 2.135.185v2.34H14.15c-1.127 0-1.472.7-1.472 1.43v1.944h2.56l-.41 2.891h-2.15v6.987C19.344 21.124 23 16.991 23 12c0-5.523-4.477-10-10-10z"/></svg>
+                </a>
+                <a href="#" class="text-diner-cream hover:text-diner-yellow transition duration-300" aria-label="Instagram">
+                    <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.851.07 1.57.07 2.443.33 3.09.58 1.096.42 1.834.992 2.502 1.66s1.24 1.406 1.66 2.502c.25.647.51 1.52.58 3.09.058 1.267.07 1.647.07 4.851s-.012 3.584-.07 4.851c-.07 1.57-.33 2.443-.58 3.09-0.42 1.096-0.992 1.834-1.66 2.502s-1.406 1.24-2.502 1.66c-.647.25-1.52.51-3.09.58-1.267.058-1.647.07-4.851.07s-3.584-.012-4.851-.07c-1.57-.07-2.443-.33-3.09-.58-1.096-.42-1.834-.992-2.502-1.66s-1.24-1.406-1.66-2.502c-.25-.647-.51-1.52-.58-3.09-.058-1.267-.07-1.647-.07-4.851s.012-3.584.07-4.851c.07-1.57.33-2.443.58-3.09 0.42-1.096 0.992-1.834 1.66-2.502s1.406-1.24 2.502-1.66c.647-.25 1.52-.51 3.09-.58 1.267-.058 1.647-.07 4.851-.07zm0-2.163c-3.268 0-3.673.013-4.954.071-1.69.077-2.73.357-3.693.738-1.127.453-2.094 1.05-3.057 2.013s-1.56 1.93-2.013 3.057c-.38.963-.66 2.003-.738 3.693-.058 1.28-.071 1.685-.071 4.954s.013 3.673.071 4.954c.077 1.69.357 2.73.738 3.693 0.453 1.127 1.05 2.094 2.013 3.057s1.93 1.56 3.057 2.013c.963.38 2.003.66 3.693.738 1.28.058 1.685.071 4.954.071s3.673-.013 4.954-.071c1.69-.077 2.73-.357 3.693-.738 1.127-.453 2.094-1.05 3.057-2.013s1.56-1.93 2.013-3.057c.38-.963.66-2.003.738-3.693.058-1.28.071-1.685.071-4.954s-.013-3.673-.071-4.954c-.077-1.69-.357-2.73-.738-3.693-0.453-1.127-1.05-2.094-2.013-3.057s-1.93-1.56-3.057-2.013c-.963-.38-2.003-.66-3.693-.738-1.28-.058-1.685-.071-4.954-.071zM12 6.865a5.135 5.135 0 100 10.27 5.135 5.135 0 000-10.27zm0 8.354a3.22 3.22 0 110-6.44 3.22 3.22 0 010 6.44zm6.206-8.913a1.2 1.2 0 100 2.4 1.2 1.2 0 000-2.4z"/></svg>
+                </a>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
